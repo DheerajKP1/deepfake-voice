@@ -96,3 +96,9 @@ if __name__ == '__main__':
 
     print('Multi classification result : gt:{}, wavegrad:{}, diffwave:{}, parallel wave gan:{}, wavernn:{}, wavenet:{}, melgan:{}'.format(result_multi[0], result_multi[1], result_multi[2], result_multi[3], result_multi[4], result_multi[5], result_multi[6]))
     print('Binary classification result : fake:{}, real:{}'.format(result_binary[0], result_binary[1]))
+    # print("out_list_multi :", out_list_multi)
+    # print("out_list_binary :", out_list_binary)
+    # out_list_binary = sorted(out_list_binary, key = lambda x: x[0])
+    # print("Fake segment with Maximum probability ", out_list_binary[-1][0], out_list_binary[-1][1])
+
+    
